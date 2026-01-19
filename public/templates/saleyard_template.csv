@@ -1,0 +1,10 @@
+date,region,category,saleyard_name,avg_price,head_count,top_price,low_price
+2024-01-15,NSW,cattle,Dubbo,655,1250,720,580
+2024-01-15,NSW,cattle,Wagga,660,890,710,590
+2024-01-15,VIC,cattle,Ballarat,670,650,730,600
+2024-01-15,QLD,cattle,Roma,640,2100,700,560
+2024-01-15,SA,cattle,Dublin,665,420,715,595
+2024-01-15,WA,cattle,Muchea,620,380,680,540
+2024-01-15,NSW,lamb,Dubbo,760,3200,820,680
+2024-01-15,VIC,lamb,Ballarat,775,2800,830,700
+2024-01-15,SA,lamb,Dublin,770,1500,825,695

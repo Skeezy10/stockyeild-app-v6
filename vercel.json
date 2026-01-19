@@ -1,0 +1,15 @@
+{
+  "framework": "nextjs",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "crons": [
+    {
+      "path": "/api/ingest",
+      "schedule": "0 */4 * * *"
+    },
+    {
+      "path": "/api/digest",
+      "schedule": "30 19 * * *"
+    }
+  ]
+}
